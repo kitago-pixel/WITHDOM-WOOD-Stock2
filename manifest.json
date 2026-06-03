@@ -2,7 +2,7 @@
   "name": "withWoodStock — 木材在庫管理",
   "short_name": "WoodStock",
   "description": "木材在庫をスマホで管理するアプリ",
-  "start_url": "./木材在庫管理_スマホ版.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#fbfaf7",
